@@ -9,10 +9,9 @@ Welcome to the slaps-saver wiki!
 
 # 단위 기능 목록
 
-|| |
+|| 링크 |
 |---|:---:|
-|  |  |
-|  |  |
+| * | [기능 목록](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EB%8B%A8%EC%9C%84-%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D) |
 
 # 페이지 목록
 
