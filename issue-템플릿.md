@@ -32,7 +32,7 @@
 - ec2로그인을 위해 멘토님이 주신 ssh키를 이용하여 접속하였지만 접속 불가
 
 ## 재현 방법
-- ssh -i ~/keys/ia.swlabs.pem ec2-user@saver.42seoul.io
+- ssh -i ~/keys/abc
 
 ## 스크린샷
 - ![이미지](file:///var/folders/4_/7d2tb6fj7t3426jm5_rmp5y00000gn/T/TemporaryItems/NSIRD_screencaptureui_zHQjFD/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-05-11%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%202.28.35.png)
