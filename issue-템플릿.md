@@ -29,7 +29,7 @@
 - ec2
 
 ## 증상
-- 받은 키를 이용하여 접속하였지만 접속 불가
+- ec2로그인을 위해 멘토님이 주신 ssh키를 이용하여 접속하였지만 접속 불가
 
 ## 재현 방법
 - ssh -i ~/keys/ia.swlabs.pem ec2-user@saver.42seoul.io
