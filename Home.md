@@ -20,3 +20,6 @@ Welcome to the slaps-saver wiki!
 || 링크 |
 |---|:---:|
 | * | [페이지 목록](https://github.com/innovationacademy-kr/slaps-saver/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%AA%A9%EB%A1%9D) |
+
+
+# 커밋 템플릿
