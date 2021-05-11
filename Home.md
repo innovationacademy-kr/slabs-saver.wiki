@@ -23,3 +23,4 @@ Welcome to the slaps-saver wiki!
 
 
 # 커밋 템플릿
+[커밋 템플릿](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EC%BB%A4%EB%B0%8B-%ED%85%9C%ED%94%8C%EB%A6%BF)
