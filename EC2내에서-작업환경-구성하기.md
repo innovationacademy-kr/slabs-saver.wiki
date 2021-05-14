@@ -7,4 +7,7 @@
     - `mysql -uroot -p`
     - slap이라는 이름의 데이터베이스를 생성합니다.
     - `create database slap;`
-    - 
+    - slap 데이터베이스를 사용할 유저를 생성합니다.
+    - `create user 'savar'@'localhost' identified by 'saver';`
+    - `grant all privileges on slap.* to 'saver'@'localhost'`
+    - `flush privileges`
