@@ -53,6 +53,8 @@
 
 4. `use tables` 으로 만들어진 모든 테이블 확인
 
+5. `desc [table-name]` 으로 테이블의 구조 확인 가능
+
 5. `select * from authors` 처럼 sql 명령어로 실행할 수 있음
 
 
