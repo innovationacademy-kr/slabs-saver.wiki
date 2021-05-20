@@ -10,7 +10,7 @@ Welcome to the slaps-saver wiki!
 | 2020-05-10 | [4차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-10(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 | 2020-05-13 | [5차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-13(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 | 2020-05-17 | [6차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-17-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
-| 2020-05-20 | [7차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-17-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
+| 2020-05-20 | [7차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-20-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 
 # 단위 기능 목록
 
