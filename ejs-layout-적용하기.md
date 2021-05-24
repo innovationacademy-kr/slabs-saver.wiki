@@ -55,8 +55,6 @@
 
 따라서 아무것도 들어가지 않았을 경우 에러가 발생하지 않게 수정을 해주자
 
-
-
 ## defineContent 선택적으로 ejs 파일 적용하기
 
 > Optional Sections
@@ -92,7 +90,7 @@
 
 그러나 이렇게 하면 문제가 될 수 있는게 `layout` 파일에 여러 개의 `view` 가 들어오는데 무작정  script 태그를 넣어주게 되면 아래의 사진처럼 `DOM` 중간에 `script` 태그가 섞이게 된다.
 
-![DOM 태그가 섞임](/Users/sanam/Desktop/Screen Shot 2021-05-24 at 10.12.28 AM.png)
+![태그 섞임](https://res.cloudinary.com/desnjikxy/image/upload/v1621823377/%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3_%E1%84%89%E1%85%A5%E1%86%A9%E1%84%8B%E1%85%B5%E1%86%B7_qwfsrd.png)
 
 ### 해결
 
@@ -139,7 +137,8 @@
 
 3. 이제 view파일의 어느곳에 `script` 태그를 넣어도 `layout` 의 마지막에 `script` 가 생성된다. 결과는 아래와 같다.
 
-![스크립트 태그가 하단에 위치한다.](/Users/sanam/Desktop/Screen Shot 2021-05-24 at 10.16.49 AM.png)
+
+![성공](https://res.cloudinary.com/desnjikxy/image/upload/v1621823276/%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%89%E1%85%A1%E1%86%BC_iyohqm.png)
 
 ## style 을 넣어주는 방법
 
@@ -176,7 +175,7 @@
    ...
    ```
 
-3. 이제 `ejs` 에서 `style.css` 를 그냥 넣어주면 끈
+3. 이제 `ejs` 에서 `style.css` 를 그냥 넣어주면 끝
 
    ```ejs
    <%- contentFor('body') %>
