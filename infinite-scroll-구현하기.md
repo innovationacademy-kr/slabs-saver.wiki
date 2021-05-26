@@ -11,7 +11,7 @@
 ```
 $(window).scroll(function() {
     console.log($(window).scrollTop(), element.scrollHeight, $(document).height(), $(window).height());
-    if ($(window).scrollTop() + DEFAULT_HEIGHT > ($(document).height() - $(window).height()) && !isUsed) { #(1)
+#(1)  if ($(window).scrollTop() + DEFAULT_HEIGHT > ($(document).height() - $(window).height()) && !isUsed) {
       isUsed = !isUsed; #(2)
       $.ajax({
         url:`/moreArticles?page=${page}`,
