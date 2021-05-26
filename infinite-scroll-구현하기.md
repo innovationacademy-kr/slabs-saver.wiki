@@ -12,7 +12,7 @@
 $(window).scroll(function() {
     console.log($(window).scrollTop(), element.scrollHeight, $(document).height(), $(window).height());
     if ($(window).scrollTop() + DEFAULT_HEIGHT > ($(document).height() - $(window).height()) && !isUsed) { #(1)
-      isUsed = !isUsed;
+      isUsed = !isUsed; #(2)
       $.ajax({
         url:`/moreArticles?page=${page}`,
         type:'get',
@@ -36,11 +36,32 @@ $(window).scroll(function() {
 
 #(1) 현재 스크롤의 맨 위쪽 위치 + 기본 높이 > 전체 문서의 높이 - 현재 보고있는 화면의 높이 될 때 서버에 요청을 통해 데이터를 받아옵니다.
 
-추가적으로 스크롤 이벤트는 굉장히 빈번하게 발생하기 때문에 스크롤이 적절한 위치에 도달 했을 때 단 한번만 동작하도록하기 위해서 isUsed 변수를 toggle 하여 활용합니다.
+데이터를 불러오는 내용은 controllers/userController.js에 moreArticles 프로퍼티에 작성되어있습니다.
 
-이후 article template에 받아온 기사 데이터로 내용을 채워줍니다.
+#(2) 추가적으로 스크롤 이벤트는 굉장히 빈번하게 발생하기 때문에 스크롤이 적절한 위치에 도달 했을 때 단 한번만 동작하도록하기 위해서 isUsed 변수를 toggle 하여 활용합니다.
+
+이후 makeTemplate(article)함수로 받아온 기사 데이터로 내용을 채워줍니다.
 
 그리고 생성한 template을 기사 리스트에 추가해줍니다.
+
+
+## 데이터 받아오기
+
+```
+  moreArticles: async (req, res, next) => {
+    const { page } = req.query;
+    const articles = await Article.findAll({
+      where: { status: 4 },
+      order: [['updatedAt', 'DESC']],
+      offset: +page,
+      limit: 3,
+    });
+    res.send(JSON.stringify(articles));
+  },
+```
+유저에서 스크롤 이벤트를 통해 데이터 요청이 오면 moreArticles를 통해 유저에게 데이터를 전해줍니다.
+
+`status = 4` (게재가 완료된 기사)를 대상으로 `최근에 업데이트 된 순서`대로 `client가 요청한 page`부터 `3개 (이후 10개로 변경)`의 기사를 전달합니다.
 
 # 파일 위치
 
