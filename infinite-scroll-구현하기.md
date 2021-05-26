@@ -40,7 +40,9 @@ $(window).scroll(function() {
 
 데이터를 불러오는 내용은 controllers/userController.js에 moreArticles 프로퍼티에 작성되어있습니다.
 
-#(2) 추가적으로 스크롤 이벤트는 굉장히 빈번하게 발생하기 때문에 스크롤이 적절한 위치에 도달 했을 때 단 한번만 동작하도록하기 위해서 isUsed 변수를 toggle 하여 활용합니다.
+#(2) 추가적으로 스크롤 이벤트는 굉장히 빈번하게 발생하기 때문에 스크롤이 적절한 위치에 도달 했을 때 단 한번만 동작하도록하기 위해서 isUsed 변수를 반전시켜 활용합니다.
+
+(true -> false로 false -> true로 반전)
 
 이후 makeTemplate(article)함수로 받아온 기사 데이터로 내용을 채워줍니다.
 
