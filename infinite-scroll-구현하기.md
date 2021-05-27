@@ -1,12 +1,14 @@
 # infinite scroll
 
-유저가 기사를 불러올 때 처음에 모든 기사를 불러오지 않고
+유저가 기사를 불러올 때 처음에 모든 기사를 불러올 경우 네트워크 데이터를 불필요하게 많이 소비하게 됩니다.
 
-최초 3개의 기사를 불러오고, 이후의 기사부터는 무한 스크롤을 통해 `비동기적`으로 서버로부터 기사를 받아옵니다.
+따라서 유저에게 필요할 때 적절하게 기사를 전달해주는 것이 필요합니다.
+
+이를 위해서 `infinite scroll`이라는 방법을 통해  최초 3개의 기사를 불러오고, 이후의 기사부터는 무한 스크롤을 통해 `비동기적`으로 서버로부터 기사를 받아옵니다.
 
 > 최초 3개의 기사는 임시로 정한 숫자이며 이후 10개 정도로 변경할 예정입니다.
 
-기사를 받아올 때 jquery를 활용하여 구현하였습니다.
+기사를 받아올 때 jquery의 ajax를 활용하여 구현하였습니다.
 
 ```
 $(window).scroll(function() {
@@ -20,19 +22,19 @@ $(window).scroll(function() {
           JSON.parse(articles).map(function(article) {
             return articleList.insertAdjacentHTML('beforeend', makeTemplate(article))
           })
+          isUsed = !isUsed;
+          page += ADD_PAGE;
         },
         error: function(err) {
           console.error("error");
         }
       });
-      isUsed = !isUsed;
-      page += ADD_PAGE;
     }
 });
 
 ```
 
-브라우저에서 스크롤 이벤트를 통해 스크롤바가 현재 화면의 바닥부분에 도달하면 새롭게 데이터를 받아옵니다.
+브라우저에서 스크롤 이벤트를 통해 스크롤바가 현재 화면의 중간정도를 지나가면 새롭게 데이터를 받아옵니다.
 
 이를 수식으로 표현하면
 
