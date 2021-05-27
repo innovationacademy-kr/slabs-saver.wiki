@@ -18,10 +18,8 @@ Welcome to the slaps-saver wiki!
 |기능| 링크 |
 |---|:---:|
 | 무한 스크롤 | [무한 스크롤](https://github.com/innovationacademy-kr/slaps-saver/wiki/infinite-scroll-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0) |
-| 메일링 기능 | [메일링 기능](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EB%A9%94%EC%9D%BC%EB%A7%81-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
- |
-| 패스포트로 로그인 구현 | [패스포트로 로그인 구현](https://github.com/innovationacademy-kr/slaps-saver/wiki/%ED%8C%A8%EC%8A%A4%ED%8F%AC%ED%8A%B8%EB%A1%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
- |
+| 메일링 기능 | [메일링 기능](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EB%A9%94%EC%9D%BC%EB%A7%81-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)|
+| 패스포트로 로그인 구현 | [패스포트로 로그인 구현](https://github.com/innovationacademy-kr/slaps-saver/wiki/%ED%8C%A8%EC%8A%A4%ED%8F%AC%ED%8A%B8%EB%A1%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)|
 
 
 || 링크 |
