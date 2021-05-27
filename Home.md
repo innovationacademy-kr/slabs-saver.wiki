@@ -29,5 +29,6 @@ Welcome to the slaps-saver wiki!
 | * | [페이지 목록](https://github.com/innovationacademy-kr/slaps-saver/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%AA%A9%EB%A1%9D) |
 
 
-# 커밋 템플릿
+# 템플릿
 [커밋 템플릿](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EC%BB%A4%EB%B0%8B-%ED%85%9C%ED%94%8C%EB%A6%BF)
+[이슈 템플릿]()
