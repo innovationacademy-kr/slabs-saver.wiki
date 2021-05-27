@@ -16,9 +16,9 @@ Welcome to the slaps-saver wiki!
 # 단위 기능 목록
 
 ## 무한 스크롤
-[무한 스크롤](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-24-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
+[무한 스크롤](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-24-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 ## 메일링
-[메일링](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-24-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
+[메일링](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-24-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 
 || 링크 |
