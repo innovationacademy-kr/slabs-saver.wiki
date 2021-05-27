@@ -22,10 +22,6 @@ Welcome to the slaps-saver wiki!
 | 패스포트로 로그인 구현 | [패스포트로 로그인 구현](https://github.com/innovationacademy-kr/slaps-saver/wiki/%ED%8C%A8%EC%8A%A4%ED%8F%AC%ED%8A%B8%EB%A1%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)|
 
 
-|| 링크 |
-|---|:---:|
-| * | [기능 목록](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EB%8B%A8%EC%9C%84-%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D) |
-
 # 페이지 목록
 
 || 링크 |
