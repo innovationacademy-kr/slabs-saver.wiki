@@ -18,7 +18,7 @@ Welcome to the slaps-saver wiki!
 ## 무한 스크롤
 [무한 스크롤](https://github.com/innovationacademy-kr/slaps-saver/wiki/infinite-scroll-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 ## 메일링
-[메일링](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-24-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+[메일링 기능 구현하기](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EB%A9%94%EC%9D%BC%EB%A7%81-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 
 
 || 링크 |
