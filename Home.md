@@ -17,7 +17,7 @@ Welcome to the slaps-saver wiki!
 |환경| 링크 |
 |---|:---:|
 | EC2에 만드는 서버 | [EC2에 만드는 서버](https://github.com/innovationacademy-kr/slaps-saver/wiki/EC2%EB%82%B4%EC%97%90%EC%84%9C-%EC%9E%91%EC%97%85%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0) |
-|로컬에 만드는 DB|[도커를 활용한 로컬DB생성]|
+|로컬에 만드는 DB|[도커를 활용한 로컬DB생성](https://github.com/innovationacademy-kr/slaps-saver/wiki/mariadb-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)|
 
 
 
