@@ -103,7 +103,8 @@
 메인부분은 부트스트랩의 `card`를 활용하여 만들었습니다.
 <details>
 <summary>card부분</summary>
-```
+
+```html
 <a href=<%=`/articles/${todayArticle.id}` %> >
       <div class="card text-dark bg-light mb-1" style="height: 5rem;">
         <div class="card-header p-2">오늘의 뉴스</div>
