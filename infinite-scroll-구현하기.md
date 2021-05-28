@@ -10,7 +10,7 @@
 
 기사를 받아올 때 jquery의 ajax를 활용하여 구현하였습니다.
 
-```
+```javascript
 $(window).scroll(function() {
     console.log($(window).scrollTop(), element.scrollHeight, $(document).height(), $(window).height());
 #(1)  if ($(window).scrollTop() + DEFAULT_HEIGHT > ($(document).height() - $(window).height()) && !isUsed) {
@@ -53,7 +53,7 @@ $(window).scroll(function() {
 
 ## 데이터 받아오기
 
-```
+```javascript
   moreArticles: async (req, res, next) => {
     const { page } = req.query;
     const articles = await Article.findAll({
