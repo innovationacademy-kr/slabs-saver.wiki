@@ -58,3 +58,42 @@ mysql -uroot -p
 create database <database name>
 create user '<username>'@'localhost' identified by '<password>';
 ```
+6. 레포지토리를 클론합니다.
+```
+git clone https://github.com/innovationacademy-kr/slaps-saver.git
+```
+7. 패키지를 설치합니다.
+```
+cd slaps-saver;
+cd slaps-saver;
+npm install
+
+npm install -g pm2
+```
+8. nginx를 설치합니다.
+
+허광남 멘토님의 [okdevty](https://okdevtv.com/mib/nginx)의 방식을 따라서 만들면 됩니다.
+
+```
+sudo amazon-linux-extras install nginx1.12
+sudo systemctl start nginx
+sudo su
+
+vi /etc/nginx/nginx.conf
+
+location / {
+        sendfile off;
+        proxy_pass         http://127.0.0.1:<어플리케이션 포트>;
+        proxy_redirect     default;
+        proxy_http_version 1.1;
+        proxy_set_header   Host              $host;
+        proxy_set_header   X-Real-IP         $remote_addr;
+        proxy_set_header   X-Forwarded-For   $proxy_add_x_forwarded_for;
+        proxy_set_header   X-Forwarded-Proto $scheme;
+        proxy_cache_bypass $http_upgrade;
+        proxy_max_temp_file_size 0;
+    }
+
+붙여넣습니다.
+
+```
