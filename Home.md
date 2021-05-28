@@ -14,7 +14,7 @@ Welcome to the slaps-saver wiki!
 | 2020-05-24 | [8차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-24-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 
 # 서버 생성 방법
-[서버 생성](https://github.com/innovationacademy-kr/slaps-saver/wiki/EC2%EB%82%B4%EC%97%90%EC%84%9C-%EC%9E%91%EC%97%85%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0)
+[서버 생성 기록](https://github.com/innovationacademy-kr/slaps-saver/wiki/EC2%EB%82%B4%EC%97%90%EC%84%9C-%EC%9E%91%EC%97%85%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0)
 
 # 단위 기능 목록
 
