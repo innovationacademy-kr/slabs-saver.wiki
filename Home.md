@@ -13,8 +13,13 @@ Welcome to the slaps-saver wiki!
 | 2020-05-20 | [7차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-20-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 | 2020-05-24 | [8차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-24-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 
-# 서버 생성 방법
-[서버 생성 기록](https://github.com/innovationacademy-kr/slaps-saver/wiki/EC2%EB%82%B4%EC%97%90%EC%84%9C-%EC%9E%91%EC%97%85%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0)
+# 환경 세팅 목록
+|환경| 링크 |
+|---|:---:|
+| EC2에 만드는 서버 | [EC2에 만드는 서버](https://github.com/innovationacademy-kr/slaps-saver/wiki/EC2%EB%82%B4%EC%97%90%EC%84%9C-%EC%9E%91%EC%97%85%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0) |
+|로컬에 만드는 DB|[도커를 활용한 로컬DB생성]|
+
+
 
 # 단위 기능 목록
 
