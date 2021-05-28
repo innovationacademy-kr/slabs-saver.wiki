@@ -35,3 +35,26 @@ source ~/.bash_profile
 ls -alrt에서 디렉토리나 파일의 생성시간이 대한민국 시간과 맞으면 된겁니다.
 ```
 5. 데이터베이스를 생성합니다.
+허광남 멘토님의 [okdevty](https://okdevtv.com/mib/mariadb)의 방식을 따라서 만들면 됩니다.
+```
+# /etc/yum.repos.d/MariaDB.repo
+# MariaDB 10.4 CentOS repository list
+# http://mariadb.org/mariadb/repositories/
+[mariadb]
+name = MariaDB
+baseurl = http://yum.mariadb.org/10.4/centos7-amd64
+gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB
+gpgcheck=1
+```
+mariadb repo파일을 생성해줍니다.
+```
+sudo yum install MariaDB-server MariaDB-client
+sudo systemctl start mariadb
+sudo mysql_secure_installation
+```
+
+```
+mysql -uroot -p
+create database <database name>
+create user '<username>'@'localhost' identified by '<password>';
+```
