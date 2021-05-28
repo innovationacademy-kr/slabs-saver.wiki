@@ -97,6 +97,9 @@ location / {
 붙여넣습니다.
 
 ```
+9. ssl적용하기
+허광남 멘토님의 [okdevty](https://okdevtv.com/mib/letsencrypt)의 방식을 따라서 만들면 됩니다.
+
 # 주의할 점 
 
 .env.sample을 참고하여 .env를 직접 설정해줘야 합니다.
