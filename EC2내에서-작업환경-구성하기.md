@@ -58,6 +58,7 @@ mysql -uroot -p
 create database <database name>
 create user '<username>'@'localhost' identified by '<password>';
 grant all privileges on <database name>.* to <아이디>@'localhost' identified by <패스워드>
+flush privileges;
 ```
 6. 레포지토리를 클론합니다.
 ```
