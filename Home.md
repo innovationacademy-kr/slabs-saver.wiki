@@ -23,7 +23,7 @@ Welcome to the slaps-saver wiki!
 |내용| 링크 |
 |---|:---:|
 |실행방법| [실행방법](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95-%EB%AA%A8%EC%9D%8C) |
-|단위 페이지 만들기| |[새로운 페이지를 만들기 예시](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EC%83%88%EB%A1%9C%EC%9A%B4-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%A5%BC-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EC%98%88%EC%8B%9C)|
+|단위 페이지 만들기| [새로운 페이지를 만들기 예시](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EC%83%88%EB%A1%9C%EC%9A%B4-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%A5%BC-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EC%98%88%EC%8B%9C)|
 # 단위 기능 목록
 
 |기능| 링크 |
