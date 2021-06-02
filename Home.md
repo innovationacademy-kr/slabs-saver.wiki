@@ -24,7 +24,7 @@ Welcome to the slaps-saver wiki!
 |---|:---:|
 |실행방법| [실행방법](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95-%EB%AA%A8%EC%9D%8C) |
 |단위 페이지 만들기| [새로운 페이지 만들기 예시](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EC%83%88%EB%A1%9C%EC%9A%B4-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EC%98%88%EC%8B%9C) |
-|모델 생성|[모델 생성]()|
+|모델 생성|[모델 생성](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EB%AA%A8%EB%8D%B8,-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-%ED%8C%8C%EC%9D%BC-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)|
 |시드 생성|[시드 생성 예시](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EC%8B%9C%EB%93%9C-%EC%83%9D%EC%84%B1-%EC%98%88%EC%8B%9C)|
 |모델 적용|[모델을 통한 데이터베이스 연동 예시](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EB%AA%A8%EB%8D%B8%EC%9D%84-%ED%86%B5%ED%95%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%97%B0%EB%8F%99-%EC%98%88%EC%8B%9C)|
 
