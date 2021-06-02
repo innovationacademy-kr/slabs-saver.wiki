@@ -39,7 +39,8 @@ Welcome to the slaps-saver wiki!
 | 자세히보기 버튼 | [자세히보기 버튼](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EC%9E%90%EC%84%B8%ED%9E%88%EB%B3%B4%EA%B8%B0-%EB%B2%84%ED%8A%BC-%EA%B5%AC%ED%98%84) |
 | 부트스트랩을 활용한 유저UI | [부트스트랩을 활용한 유저UI](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EB%B6%80%ED%8A%B8%EC%8A%A4%ED%8A%B8%EB%9E%A9%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%9C%A0%EC%A0%80-UI) |
 
-
+# 유용한 링크
+[링크 모음](https://www.notion.so/82a55bb9a1424c818791e846532f1847)
 
 # 페이지 목록
 
