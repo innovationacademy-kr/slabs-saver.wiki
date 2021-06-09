@@ -12,8 +12,8 @@ Welcome to the slaps-saver wiki!
 | 2020-04-29 | [1차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-04-29-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 | 2020-05-03 | [2차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-03-(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 | 2020-05-06 | [3차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-06-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
-| 2020-05-10 | [4차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-10(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
-| 2020-05-13 | [5차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-13(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
+| 2020-05-10 | [4차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-10-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
+| 2020-05-13 | [5차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-13-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 | 2020-05-17 | [6차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-17-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 | 2020-05-20 | [7차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-20-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 | 2020-05-24 | [8차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-24-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
