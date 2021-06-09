@@ -1,6 +1,11 @@
 Welcome to the slaps-saver wiki!
 
-# 회의록
+# 프로젝트 2차 회의록
+|날짜| 회의록 |
+|---|:---:|
+| 2021-06-07 | [9차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-06-07-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
+
+# 프로젝트 1차 회의록
 
 |날짜| 회의록 |
 |---|:---:|
@@ -12,7 +17,6 @@ Welcome to the slaps-saver wiki!
 | 2020-05-17 | [6차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-17-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 | 2020-05-20 | [7차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-20-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 | 2020-05-24 | [8차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-24-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
-| 2021-06-07 | [9차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-06-07-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 
 # 환경 세팅 목록
 |환경| 링크 |
