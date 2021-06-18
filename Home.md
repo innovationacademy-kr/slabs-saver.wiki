@@ -5,6 +5,7 @@ Welcome to the slaps-saver wiki!
 |---|:---:|
 | 2021-06-07 | [9차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-06-07-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 | 2021-06-10 | [10차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-06-10-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D)| 
+| 2021-06-17 | [11차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-06-17-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 # 프로젝트 1차 회의록
 
