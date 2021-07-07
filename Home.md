@@ -25,6 +25,9 @@ Welcome to the slaps-saver wiki!
 | 2020-05-20 | [7차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-20-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 | 2020-05-24 | [8차회의](https://github.com/innovationacademy-kr/slaps-saver/wiki/2021-05-24-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 
+# 프로젝트 디렉토리 구조 설명
+- [링크](https://github.com/innovationacademy-kr/slabs-saver/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
+
 # 환경 세팅 목록
 |환경| 링크 |
 |---|:---:|
