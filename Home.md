@@ -52,7 +52,8 @@ Welcome to the slaps-saver wiki!
 | 부트스트랩을 활용한 유저UI | [부트스트랩을 활용한 유저UI](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EB%B6%80%ED%8A%B8%EC%8A%A4%ED%8A%B8%EB%9E%A9%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%9C%A0%EC%A0%80-UI) |
 | multer를 사용한 이미지업로드 | [링크](https://github.com/innovationacademy-kr/slabs-saver/wiki/multer-s3%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-S3%EC%97%90-%ED%8C%8C%EC%9D%BC-%EC%97%85%EB%A1%9C%EB%93%9C%ED%95%98%EA%B8%B0) |
 
-
+# 시퀀스 다이어그램
+[링크 모음](https://github.com/innovationacademy-kr/slabs-saver/wiki/slabs-saver-%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
 
 # 유용한 링크
 [링크 모음](https://www.notion.so/82a55bb9a1424c818791e846532f1847)
