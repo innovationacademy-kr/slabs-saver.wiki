@@ -49,6 +49,10 @@ const { s3ImageUpload } = require('../lib/aws/s3Uploader');
 // request에 1개의 이미지가 존재하는 경우 .single() 메소드를  사용하며 매개변수는 FormData에 지정했던 키값을 전달합니다.
 router.post('/upload/image', s3ImageUpload({ folder: 'article' }).single('image'), articleCtrl.request.uploadImage)
 ```
+해당 미들웨어가 정상적으로 작동한 경우 컨트롤러내부에서 request객체 내부에서 접근할 수 있습니다.
+```javascript
+```
+
 
 프론트단에서 FormData을 통해 전달할 때는 다음과 같습니다.
 ```javascript
