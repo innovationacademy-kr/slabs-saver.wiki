@@ -75,8 +75,9 @@ Welcome to the slaps-saver wiki!
 | * | [페이지 목록](https://github.com/innovationacademy-kr/slaps-saver/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%AA%A9%EB%A1%9D) |
 
 # 서버 배포방법
+|| 링크 |
 |---|:---:|
-| EC2 생성 | https://earthkingman.tistory.com/137 |
+| EC2 생성 | (https://earthkingman.tistory.com/137) |
 
 
 # 템플릿
