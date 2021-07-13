@@ -47,7 +47,7 @@ words = words.map((item) => {
 - 위에서 가져온 sequelizer 객체의 값을 수정하고자할 때, sequelizer 객체가 model에대한 정보를 모두 포함하고있어서, 원하는대로 수정이 되지 않는다.
 
 ```jsx
-item.**dataValues**.TodayWord.date = moment(item.TodayWord.date).format('YYYY-MM-DD');
+item.dataValues.TodayWord.date = moment(item.TodayWord.date).format('YYYY-MM-DD');
 ```
 
 - 위처럼 객체 내부의 dataValues 객체에 접근해서 값을 할당하면 문제가 해결되는데, 그러면 코드가 너무 길고 지저분해진다.
