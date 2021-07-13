@@ -83,6 +83,10 @@ Welcome to the slaps-saver wiki!
 |---|:---:|
 | EC2 생성 | (https://earthkingman.tistory.com/137) |
 
+# ERD
+|| 링크 | 비밀번호 |
+|---|:---:|:---:|
+| ERD | (https://aquerytool.com/aquerymain/index/?rurl=a4fa0149-0ea1-4e0a-97e7-c41a480f1a31) |  yzv011  |
 
 # 템플릿
 1. [커밋 템플릿](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EC%BB%A4%EB%B0%8B-%ED%85%9C%ED%94%8C%EB%A6%BF)
