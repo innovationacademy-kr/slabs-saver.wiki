@@ -58,6 +58,9 @@ Welcome to the slaps-saver wiki!
 | 패스포트로 로그인 구현 | [패스포트로 로그인 구현](https://github.com/innovationacademy-kr/slaps-saver/wiki/%ED%8C%A8%EC%8A%A4%ED%8F%AC%ED%8A%B8%EB%A1%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)|
 | ejs layout적용하기 | [ejs layout적용하기](https://github.com/innovationacademy-kr/slaps-saver/wiki/ejs-layout-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0) |
 | ejs에서 npm install로 설치한 모듈 사용하기 | [ejs에서 npm install로 설치한 모듈 사용하기](https://github.com/innovationacademy-kr/slaps-saver/wiki/ejs%EC%97%90%EC%84%9C-npm-install-%EB%A1%9C-%EC%84%A4%EC%B9%98%ED%95%9C-%EB%AA%A8%EB%93%88%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%B4%EB%B3%B4%EC%9E%90) |
+| ejs에서 npm install로 설치한 모듈 사용하기 | [ejs에서 npm install로 설치한 모듈 사용하기](https://github.com/innovationacademy-kr/slaps-saver/wiki/ejs%EC%97%90%EC%84%9C-npm-install-%EB%A1%9C-%EC%84%A4%EC%B9%98%ED%95%9C-%EB%AA%A8%EB%93%88%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%B4%EB%B3%B4%EC%9E%90) |
+| ejs환경에서 데이터 주고받기 | [JSON메소드를 활용해 데이터 통신하기](https://github.com/innovationacademy-kr/slabs-saver/wiki/JSON%EB%A9%94%EC%86%8C%EB%93%9C%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%B4-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%86%B5%EC%8B%A0%ED%95%98%EA%B8%B0) |
+
 | 자세히보기 버튼 | [자세히보기 버튼](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EC%9E%90%EC%84%B8%ED%9E%88%EB%B3%B4%EA%B8%B0-%EB%B2%84%ED%8A%BC-%EA%B5%AC%ED%98%84) |
 | 부트스트랩을 활용한 유저UI | [부트스트랩을 활용한 유저UI](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EB%B6%80%ED%8A%B8%EC%8A%A4%ED%8A%B8%EB%9E%A9%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%9C%A0%EC%A0%80-UI) |
 | multer를 사용한 이미지업로드 | [링크](https://github.com/innovationacademy-kr/slabs-saver/wiki/multer-s3%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-S3%EC%97%90-%ED%8C%8C%EC%9D%BC-%EC%97%85%EB%A1%9C%EB%93%9C%ED%95%98%EA%B8%B0) |
