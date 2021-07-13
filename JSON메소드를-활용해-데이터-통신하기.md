@@ -14,10 +14,10 @@
 
     res.render('author/signup', 
     { 
-    title: 'signup', 
-    layout: 'layout/adminLayout', 
-    user, userJson: JSON.stringify(user), //변환
-    POSITION 
+      title: 'signup', 
+      layout: 'layout/adminLayout', 
+      user, userJson: JSON.stringify(user), //변환
+      POSITION 
     });
     ```
 
