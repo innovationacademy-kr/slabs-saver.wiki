@@ -16,7 +16,8 @@
     { 
       title: 'signup', 
       layout: 'layout/adminLayout', 
-      user, userJson: JSON.stringify(user), //변환
+      user, 
+      userJson: JSON.stringify(user), //변환
       POSITION 
     });
     ```
