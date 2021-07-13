@@ -38,6 +38,7 @@ Welcome to the slaps-saver wiki!
 |---|:---:|
 | EC2에 만드는 서버 | [EC2에 만드는 서버](https://github.com/innovationacademy-kr/slaps-saver/wiki/EC2%EB%82%B4%EC%97%90%EC%84%9C-%EC%9E%91%EC%97%85%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0) |
 |로컬에 만드는 DB|[도커를 활용한 로컬DB생성](https://github.com/innovationacademy-kr/slaps-saver/wiki/mariadb-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)|
+|안드로이드 개발환경 세팅|[안드로이드 개발환경 세팅](https://github.com/innovationacademy-kr/slabs-saver/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85)|
 
 # 실행 방법 모음
 |내용| 링크 |
