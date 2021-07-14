@@ -82,6 +82,7 @@ Welcome to the slaps-saver wiki!
 || 링크 |
 |---|:---:|
 | EC2 생성 | (https://earthkingman.tistory.com/137) |
+| EC2 접속 및 환경준비 | (https://earthkingman.tistory.com/138) |
 
 # ERD
 || 링크 | 비밀번호 |
