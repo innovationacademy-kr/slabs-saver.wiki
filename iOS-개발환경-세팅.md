@@ -84,17 +84,17 @@ pod 'Firebase/Analytics'
 <pod install 유의사항>
 
 pod install 시 CocooaPods 1.10.0 이상의 버전을 요구함으로
-이전 'brew install cocoapods' 작업 수행 시 버전에 유의해야합니다.
+이전 `brew install cocoapods` 작업 수행 시 버전에 유의해야합니다.
 
 혹 실수로 낮은 버전을 받았을 시에는 아래 명령어로 버전을 확인하고
 
-'pod --version' 
+`pod --version`
+
 
 아래 명령어로 업데이트 시켜주고
+`sudo gem install cocoapods -v 1.10.1`
 
-'sudo gem install cocoapods -v 1.10.1'
-
-'pod install' 재시도합니다.
+`pod install` 재시도합니다.
 
 
 
