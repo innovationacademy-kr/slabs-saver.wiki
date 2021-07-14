@@ -77,6 +77,10 @@ pod 'Firebase/Analytics'
 <img width="984" alt="7" src="https://user-images.githubusercontent.com/53016167/125625250-579cd7c3-da85-4730-946f-9d6ae907ec5f.png">
 
 
+
+
+
+
 <pod install 유의사항>
 
 pod install 시 CocooaPods 1.10.0 이상의 버전을 요구함으로
@@ -91,6 +95,11 @@ pod install 시 CocooaPods 1.10.0 이상의 버전을 요구함으로
 'sudo gem install cocoapods -v 1.10.1'
 
 'pod install' 재시도합니다.
+
+
+
+
+
 
 
 
