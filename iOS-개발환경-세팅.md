@@ -58,7 +58,7 @@ info.plist 파일에서 App Transport Security Settings 항목을 추가하고, 
 
 (cocoa pods가 없는 경우 → `brew install cocoapods`)
 
-iterm을 켜서 `saver-ios.xcodeproj` 파일이 있는 디렉토리에서 `pod init` 을 수행하고,
+iterm을 켜서 `saver-ios.xcodeproj` 파일이 있는 'saver-ios' 디렉토리에서 `pod init` 을 수행하고,
 
 만들어진 `podfile`에 다음 코드를 추가합니다.
 
@@ -75,6 +75,24 @@ pod 'Firebase/Analytics'
 그 후 `pod install` 명령을 실행하면 설치 완료
 
 <img width="984" alt="7" src="https://user-images.githubusercontent.com/53016167/125625250-579cd7c3-da85-4730-946f-9d6ae907ec5f.png">
+
+
+<pod install 유의사항>
+
+pod install 시 CocooaPods 1.10.0 이상의 버전을 요구함으로
+이전 'brew install cocoapods' 작업 수행 시 버전에 유의해야합니다.
+
+혹 실수로 낮은 버전을 받았을 시에는 아래 명령어로 버전을 확인하고
+
+'pod --version' 
+
+아래 명령어로 업데이트 시켜주고
+
+'sudo gem install cocoapods -v 1.10.1'
+
+'pod install' 재시도합니다.
+
+
 
 개발은 `saver-ios.xcworkspace` 에서 진행한다.
 
