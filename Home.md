@@ -4,6 +4,7 @@ Welcome to the slaps-saver wiki!
 |날짜| 회의록 |
 |---|:---:|
 | 2021-07-12 | [15차 회의](https://github.com/innovationacademy-kr/slabs-saver/wiki/2021-07-12-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
+| 2021-07-19 | [[16차 회의]](https://github.com/innovationacademy-kr/slabs-saver/wiki/2021-07-19-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D)| 
 
 # 프로젝트 2차 회의록
 |날짜| 회의록 |
