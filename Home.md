@@ -100,5 +100,5 @@ Welcome to the slaps-saver wiki!
 2. [이슈 템플릿](https://github.com/innovationacademy-kr/slaps-saver/wiki/issue-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 # 개발중인 앱 다운로드 링크
-1. [안드로이드](https://drive.google.com/file/d/15fNzZDjbGYJhhaMq8UX2WZkCMi0yNUfo/view?usp=sharing)
+1. [안드로이드](https://drive.google.com/file/d/1nUPpBDrf-D3e2KkzZG07jc0TnJAv0pyj/view?usp=sharing)
 2. ios
