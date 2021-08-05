@@ -104,4 +104,4 @@ Welcome to the slaps-saver wiki!
 
 # 개발중인 앱 다운로드 링크
 1. [안드로이드](https://drive.google.com/file/d/1nUPpBDrf-D3e2KkzZG07jc0TnJAv0pyj/view?usp=sharing)
-2. ios
+2. ios https://testflight.apple.com/join/ChZe3Xj5
