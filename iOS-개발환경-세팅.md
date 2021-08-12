@@ -131,3 +131,6 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 ```
 
 <img width="1646" alt="9" src="https://user-images.githubusercontent.com/53016167/125625406-2cae471b-a8ed-40ca-b286-a9d06f9a711b.png">
+
+##3. Config 파일 추가
+saver-ios/Config.xcconfig 파일을 추가한다.
