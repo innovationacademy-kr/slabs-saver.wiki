@@ -100,6 +100,9 @@ Welcome to the slaps-saver wiki!
 |---|:---:|:---:|
 | ERD | (https://aquerytool.com/aquerymain/index/?rurl=a4fa0149-0ea1-4e0a-97e7-c41a480f1a31) |  yzv011  |
 
+# DB 일일 백업
+* https://github.com/innovationacademy-kr/slabs-saver/wiki/SAVER-DB-Backup-Daily
+
 # 템플릿
 1. [커밋 템플릿](https://github.com/innovationacademy-kr/slaps-saver/wiki/%EC%BB%A4%EB%B0%8B-%ED%85%9C%ED%94%8C%EB%A6%BF)
 2. [이슈 템플릿](https://github.com/innovationacademy-kr/slaps-saver/wiki/issue-%ED%85%9C%ED%94%8C%EB%A6%BF)
