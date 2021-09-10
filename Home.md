@@ -111,5 +111,6 @@ Welcome to the slaps-saver wiki!
 1. [안드로이드](https://drive.google.com/file/d/1nUPpBDrf-D3e2KkzZG07jc0TnJAv0pyj/view?usp=sharing)
 2. ios https://testflight.apple.com/join/ChZe3Xj5
 
-# 구글 플레이스토어 링크 (안드로이드)
-[플레이스토어 링크](https://play.google.com/store/apps/details?id=com.seoul42.saver_android)
+# 앱 다운로드 링크
+* [안드로이드](https://play.google.com/store/apps/details?id=com.seoul42.saver_android)
+* [iOS](https://apps.apple.com/kr/app/세이버/id1578257370)
